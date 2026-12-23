@@ -14,11 +14,21 @@ will tolerate before calling a ride uncomfortable.
 As shipped, the passive model lands short of that standard's top comfort band.
 Finding damper values that reach it is the point of the demo.
 
+## Get this demo
+
+This demo is part of the [DyadDemos](https://github.com/DyadLang/DyadDemos) collection.
+Get it on its own with:
+
+```sh
+git clone https://github.com/DyadLang/PassiveSuspension.git
+cd PassiveSuspension
+```
+
 ## Getting Started
 
 Requires Dyad 3.6 (Julia 1.13.4). See the [3.6 upgrade validation report](docs/upgrade-3.6-validation.md) for analysis results and regression checks ([3.5 report](docs/upgrade-3.5-validation.md) kept for history).
 
-Download this folder to your machine and open it in VS Code with the [Dyad
+Open the cloned folder in VS Code with the [Dyad
 extension](https://help.juliahub.com/dyad/dev/getting_started/).
 
 ## Models
