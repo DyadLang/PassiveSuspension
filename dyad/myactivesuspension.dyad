@@ -109,6 +109,8 @@ metadata {
     "tests": {
       "case1": {
         "stop": 10,
+        "solver": "Rodas5P",
+        "automatic_discontinuity_detection": true,
         "atol": {
           "wheel.mass.s": 0.001,
           "seat.mass.s": 0.001,
